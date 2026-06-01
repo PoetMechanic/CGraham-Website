@@ -1,0 +1,818 @@
+site:
+  heading_html: <em>Cameron Graham</em>
+  news: ['Sweet People — for violin, double bass, keyboard, percussion, sensory percussion, live film and soundtrack — <a href="https://www.lso.co.uk/">London Symphony Orchestra</a>, April 22 2026.', 'Tear Cocktail — participatory installation — <a href="https://bek.no/en/">BEK Bergen</a>, February 21 2026.', 'IFMZ Research Residency, Zurich, Spring 2027.']
+  bio_html: 'Cameron Graham is a composer and intermedia artist currently based in London. His practice cultivates ecosystems of electronic sound, simulation and live performance that forge parafictional, uncanny, speculative worlds, in which sound, sculptural entities and moving image fold into one another, each a simulation of the other.
+
+    .<br><br> Commissions include the Guggenheim Museum New York, London Symphony Orchestra, IRCAM, Orchestre Philharmonique de Radio France, Brussels Philharmonic, Schallfeld Ensemble Graz, ZHdK Zurich, BEK Bergen, and Somerset House. His work has been performed and exhibited at FACT Liverpool, ICA London, Solyanka Ground Moscow, Museo Thyssen-Bornemisza Madrid, Centrale Fies, Matts Gallery London, and elsewhere.<br><br> He releases electronic music on Phantom Limb and is one half of the duo PHORNE with artist and dramaturg Klara Kofen. He holds an AHRC-funded PhD, is a senior lecturer at Richmond-upon-Thames College, and holds visiting and associate lecturer positions at at City St. George''s University, the University of Surrey, and .'
+  affiliations: ['Lecturer and Supervisor, <a href="https://www.city.ac.uk/">City St. George''s University London</a>.', 'Module Leader, <a href="https://www.surrey.ac.uk/">University of Surrey</a>.', 'Senior Lecturer, <a href="https://www.richmond.ac.uk/">Richmond-upon-Thames College</a> (UAL).', 'Electronic music released on <a href="https://phantomlimblabel.bandcamp.com/">Phantom Limb</a>.']
+  links: ['<a href="mailto:camerongraham1@gmail.com">email</a>', '<a href="https://www.instagram.com/poet_mechanic/">instagram</a>', '<a href="https://camerongrahammusic.com">cargo site</a>']
+  show:
+    heading: true
+    news: true
+    bio: true
+    affiliations: true
+    links: true
+themes:
+- slug: sensory-percussion
+  label: sensory percussion
+- slug: collaboration
+  label: collaboration
+- slug: electronic
+  label: electronic
+- slug: film
+  label: film
+- slug: installation
+  label: installation
+entries:
+- id: 1
+  date: spring 2027
+  sort: '2027-03-01'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: Research residency, <a href="https://www.zhdk.ch/en/icst">IFMZ / ICST</a>, Zurich.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 2
+  date: apr 2026
+  sort: '2026-04-22'
+  visible: true
+  types: [concert-music]
+  themes: [sensory-percussion]
+  description_html: '<em>Sweet People</em> — for violin, double bass, keyboard, percussion, sensory percussion, live film and soundtrack. <a href="https://www.lso.co.uk/">London Symphony Orchestra</a>, April 22 2026. Commission: London Symphony Orchestra.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 3
+  date: apr 2026
+  sort: '2026-04-09'
+  visible: true
+  types: [research, performance]
+  themes: [sensory-percussion]
+  description_html: Artist talk and postgraduate seminar, <a href="https://www.zhdk.ch/en/icst">ICST / ZHdK</a>, Zurich, April 9 2026.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 4
+  date: feb 2026
+  sort: '2026-02-21'
+  visible: true
+  types: [installation]
+  themes: [sensory-percussion, installation]
+  description_html: <em>Tear Cocktail</em> — participatory installation; sensory percussion sensors, two-channel film. <a href="https://bek.no/en/">BEK Bergen</a>, February 21 2026.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 5
+  date: feb 2026
+  sort: '2026-02-16'
+  visible: true
+  types: [research, performance]
+  themes: [sensory-percussion]
+  description_html: 'Workshop: "Intermedia Time and Sensory Assemblages". <a href="https://bek.no/en/">BEK Bergen</a>, February 16–21 2026.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 6
+  date: jan 2026
+  sort: '2026-01-13'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: <em>Rhadinace</em> — film screening. Sonic Acts and wysiwyg, January 13 2026. Dir. Fergus Carmichael.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 7
+  date: nov 2025
+  sort: '2025-11-14'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: Artist-in-Residence, etsdts London, November 10–30 2025. Soundhub presentation, LSO St. Luke's, November 14 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 8
+  date: nov 2025
+  sort: '2025-11-07'
+  visible: true
+  types: [research, performance]
+  themes: []
+  description_html: 'Seminar: "Scores and Modalities of Movement". Royal College of Art, November 7 2025.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 9
+  date: oct 2025
+  sort: '2025-10-31'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic, collaboration]
+  description_html: PHORNE live — Horse Hospital, London, October 31 2025. Duo with Klara Kofen.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 10
+  date: oct 2025
+  sort: '2025-10-01'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: Live show, Spanners, London, October 1 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 11
+  date: sept 2025
+  sort: '2025-09-20'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Fake and Extinct</em> — installative music, sound and performance. With Klara Kofen. <a href="https://www.museothyssen.org/">Museo Thyssen-Bornemisza</a>, Madrid, September 20 2025. Re-commission.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 12
+  date: jul–oct 2025
+  sort: '2025-07-01'
+  visible: true
+  types: [installation, moving-image]
+  themes: [film, collaboration, installation]
+  description_html: '<em>Resonance: Hebei Imaginations</em> — four-channel film, simulation, sound and music. With Gary Zhexi Zhang. Hebei Museum, China, July–October 2025.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 13
+  date: jul 2025
+  sort: '2025-07-26'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Fake and Extinct</em> — installative music, sound and performance. With Klara Kofen. <a href="https://www.centrale-fies.it/">Centrale Fies</a>, Trento, Italy, July 26 2025. Centrale Fies Liveworks Fellowship.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 14
+  date: jul 2025
+  sort: '2025-07-06'
+  visible: true
+  types: [performance]
+  themes: [sensory-percussion]
+  description_html: Big Throw performance series. Horse Hospital, London, July 6 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 15
+  date: jun 2025
+  sort: '2025-06-20'
+  visible: true
+  types: [research, performance]
+  themes: [sensory-percussion]
+  description_html: 'Artist residency and new work: <em>Abat-Voix</em>. <a href="https://bek.no/en/">BEK Bergen</a>, June 20 2025.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 16
+  date: jun 2025
+  sort: '2025-06-01'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: <em>Rhadinace</em> — UK film tour, June–September 2025. Dir. Fergus Carmichael. Sound, music, engineer.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 17
+  date: jun 2025
+  sort: '2025-06-01'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: Artist Talk / Q&A, curated by <a href="https://otolithgroup.org/">Otolith Group</a>. <a href="https://www.fact.co.uk/">FACT Liverpool</a>, June 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 18
+  date: mar 2025
+  sort: '2025-03-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Life in Pink</em> — for stereo vinyl players (or tape), flute, tenor sax, violin, cello, percussion (6 mins.). UNMD Ensemble, Minnesota, March 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 19
+  date: mar 2025
+  sort: '2025-03-01'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: 'OpenLab #3: Synthetic Minds symposium. <a href="https://www.medialab-matadero.es/en">MediaLab Matadero</a>, Madrid, March 2025.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 20
+  date: feb 2025
+  sort: '2025-02-21'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Admiror, Or Revolutionary Sentiments</em> — video, voice, sensory percussion, motion capture, spatial sound. With Klara Kofen, Bahar Noorizadeh, Rudá Cabral. <a href="https://www.fact.co.uk/">FACT Liverpool</a>, February 21 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 21
+  date: jan 2025
+  sort: '2025-01-01'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: <em>Rhadinace</em> — New Contemporaries. With Fergus Carmichael. <a href="https://www.ica.art/">ICA London</a> / Karst Plymouth, January 2025. Dir. Fergus Carmichael. Sound, music, engineer.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 22
+  date: '2025'
+  sort: '2025-01-01'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: <em>Eclogue</em> — film score (65 mins.). Dir. Fergus Carmichael. Sound, music, engineer.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 23
+  date: 2025–26
+  sort: '2025-01-01'
+  visible: true
+  types: [intermedia, performance]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Christine</em> — intermedia work for ROLI seaboard, digital percussion, electronics, stage lighting, video. With Zubin Kanga / <a href="https://www.cyborgsoloists.com/">Cyborg Soloists</a>. EP and album release on Phantom Limb, 2026.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 24
+  date: dec 2024
+  sort: '2024-12-06'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>110 Fathoms</em> — audiovisual performance; music, sound and sensory percussion. With Klara Kofen. <a href="https://www.mattsgallery.org/">Matts Gallery</a>, London, December 6 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 25
+  date: oct 2024
+  sort: '2024-10-30'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: '<em>Admiror, Or Revolutionary Sentiments</em> — <a href="https://www.guggenheim.org/">Guggenheim Museum</a>, New York, October 30 2024. Commission: Guggenheim Foundation. With Klara Kofen, Bahar Noorizadeh, Rudá Cabral.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 26
+  date: oct 2024
+  sort: '2024-10-15'
+  visible: true
+  types: [performance, intermedia]
+  themes: [collaboration]
+  description_html: <em>Dead Cat Bounce</em> (2024 tour) — a Waste Paper Opera production with Gary Zhexi Zhang. Soft Ground Sheffield October 15; Nottingham Contemporary July 29; Birmingham Eastside Projects May 14.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 27
+  date: aug 2024
+  sort: '2024-08-22'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>thoroughfare</em> — music and sensory percussion for installative performance. With Klara Kofen. Performing Arts Forum (PAF), France, August 22 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 28
+  date: jul 2024
+  sort: '2024-07-04'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: '<em>Abstracts, With Love</em> — sensory sound percussion, music, film, lighting and spoken text. With Klara Kofen, James Oldham and Chihiro Ono. Future Places Centre, Lancaster, July 4 2024. Commission: Future Places Centre.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 29
+  date: may 2024
+  sort: '2024-05-26'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: '<em>J''ai Attrapé un Éclair</em> — sensory sound percussion, music. With Blandine Briere, G. Lavenant, Sofian Jouinni and Hakim. <a href="https://www.lelieuunique.com/">Le Lieu Unique</a>, Nantes, May 26 2024. Commission: Le Lieu Unique.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 30
+  date: mar 2024
+  sort: '2024-03-02'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: '<em>Metamers</em> — multichannel sound and music; film by Gary Zhexi Zhang with Fergus Carmichael. <a href="https://epfl-pavilions.ch/">EPFL Pavilions</a>, Lausanne, February 24–March 24 2024. Commission: EPFL Lausanne / Enter the Hyper Scientific. 5.1 mix.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 31
+  date: mar 2024
+  sort: '2024-03-02'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion]
+  description_html: <em>Admiror, Or Revolutionary Sentiments</em> — <a href="https://www.medialab-matadero.es/en">MediaLab Matadero</a>, Madrid, March 2024. Supported by Medialab Matadero.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 32
+  date: mar 2024
+  sort: '2024-03-02'
+  visible: true
+  types: [performance, intermedia]
+  themes: []
+  description_html: <em>Untitled, or, 'the thing about shoegaze is it doesn't'</em> — piano, film trio, soundtrack. Wasserman Projects, Detroit, March 2 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 33
+  date: 2024–25
+  sort: '2024-01-01'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: '<em>Rhadinace</em> — film (9 mins.). Dir. Fergus Carmichael. Sound, music, engineer. Exhibited: ICA London; Karst Plymouth.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 34
+  date: dec 2023
+  sort: '2023-12-05'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: BBC 6 Music solo show and interview. MediaCity, Manchester, December 5 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 35
+  date: nov 2023
+  sort: '2023-11-17'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Admiror, Or Revolutionary Sentiments</em> — Østre, Bergen, November 17 2023. Originally commissioned by <a href="https://bek.no/en/">BEK Bergen</a> / Re-Imagine Europe.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 36
+  date: oct 2023
+  sort: '2023-10-01'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: 'Symposium: "The Only Lasting Truth is Change". BEK Bergen, October 2023.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 37
+  date: aug 2023
+  sort: '2023-08-25'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: <em>Becoming a Beach Angel</em> — album release. <a href="https://phantomlimblabel.bandcamp.com/">Phantom Limb Label</a>, August 25 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 38
+  date: mar 2023
+  sort: '2023-03-24'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: <em>Go Out</em> — EP release. <a href="https://phantomlimblabel.bandcamp.com/">Phantom Limb Label</a>, March 24 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 39
+  date: '2023'
+  sort: '2023-06-01'
+  visible: true
+  types: [concert-music]
+  themes: []
+  description_html: <em>Liquid Strange</em> — for mixed object ensemble. Ongoing from 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 40
+  date: jul 2022
+  sort: '2022-07-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Untitled 3, or, Thirty-three Confessions</em> — for cello, clarinet, e. guitar, piano, optional video, 3D-printed confessionals (14 mins.). Plus-minus Ensemble. Nuffield Theatre, Southampton, July 2022.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 41
+  date: jun 2022
+  sort: '2022-06-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>Honey for Raffaele</em> — for violin, cello, percussionist and three performers, object-instruments, water, honey, herbs and spices (14 mins.). For Concavo Convesso Ensemble, Italy. Commission: Concavo Convesso Ensemble.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 42
+  date: may 2022
+  sort: '2022-05-05'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Life in Pink</em> — for stereo vinyl players, flute, tenor sax, violin, cello, percussion (6 mins.). ICE Ensemble. Roulette, Brooklyn, New York, May 5 2022.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 43
+  date: oct 2021
+  sort: '2021-10-01'
+  visible: true
+  types: [installation, intermedia]
+  themes: [installation, collaboration]
+  description_html: <em>Encounters</em> — intermedia exhibition. Aponia Gallery, Paris, October 2021.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 44
+  date: oct 2021
+  sort: '2021-10-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>Christine</em> — first commission. For Zubin Kanga / Cyborg Soloists. Commission: Cyborg Soloists, October 2021.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 45
+  date: jul 2021
+  sort: '2021-07-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Honey for Lello</em> — ensemble, object-instruments, electuaries. For Concavo Convesso Ensemble. Matera, Italy, July 2021.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 46
+  date: jun 2021
+  sort: '2021-06-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Thirty Three Confessions</em> — for cello, clarinet, e. guitar, piano, optional video, 3D-printed confessionals (14 mins.). For Plus-Minus Ensemble, June 2021.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 47
+  date: jan 2021
+  sort: '2021-01-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>Untitled 2</em> — Riot Ensemble. Commission: Riot Ensemble, January 2021.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 48
+  date: aug 2020
+  sort: '2020-08-13'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>The Noise and Hardware Caravan Club</em> — for violin, cello, bass clarinet, e. guitar, percussion, tape players, video duo, electronics, autonomous sound sculpture, neon light, scenography (22 mins.). <a href="https://www.schallfeld.at/">Schallfeld Ensemble</a>, Graz. Schaumbad Graz, August 13 2020. Commission: Schallfeld Ensemble / ST.A.iR Fellowship.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 49
+  date: sept 2020
+  sort: '2020-09-18'
+  visible: true
+  types: [installation]
+  themes: [installation, collaboration]
+  description_html: <em>Lot No. 1517</em> — video installation and audiovisual experiment. For lovemusic collective, September 18 2020.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 50
+  date: mar 2020
+  sort: '2020-03-09'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: <em>Untitled, or, Symphony of Red Bubbles</em> — for video trio, electronics, trumpet, trombone, clarinet, voice (15 mins.). For loadbang ensemble, March 9 2020.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 51
+  date: apr 2019
+  sort: '2019-04-01'
+  visible: true
+  types: [installation]
+  themes: [installation, collaboration]
+  description_html: '<em>Contact Results in Contagion</em> — music, living sculpture and installation across five intermedia spaces. Solyanka Ground Gallery, Moscow, April 2019. Commission and support: Solyanka Gallery and British Council (UK-Russia Year of Music). Concept, design, direction: Cameron Graham. Curator/producer: Sasha Elina.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 52
+  date: dec 2019
+  sort: '2019-12-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>Abide Within Plenitude</em> — for violin, cello, flute, clarinet, film, sine tones (24 mins.). ZHdK Zurich, December 2019. Commission: ZHdK Zurich.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 53
+  date: feb 2019
+  sort: '2019-02-01'
+  visible: true
+  types: [concert-music]
+  themes: [collaboration]
+  description_html: '<em>Bin Bag: Body Labour</em> — for vodka, three percussionists, performer (12 mins.). XY Ensemble. Commission: XY Ensemble, February 2019.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 54
+  date: 2018–20
+  sort: '2019-01-01'
+  visible: true
+  types: [installation, performance]
+  themes: [sensory-percussion, installation]
+  description_html: '<em>Your Body is a Colony</em> — performance installation for solo performer, infrasound, stethoscope microphones and controlled feedback. First commissioned: Zil Cultural Centre, 2019–20. Revised version in development.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 55
+  date: dec 2018
+  sort: '2018-12-01'
+  visible: true
+  types: [concert-music]
+  themes: []
+  description_html: <em>SLOW.BURN.FOOTWORK</em> (revised) — Dialogues Festival, Salzburg, December 2018.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 56
+  date: jun 2018
+  sort: '2018-06-01'
+  visible: true
+  types: [concert-music]
+  themes: []
+  description_html: '<em>SLOW.BURN.FOOTWORK</em> — for large orchestra (3.3.3.3 | 6.3.2.2 | 2perc | strings; 6–7 mins.). <a href="https://www.radiofrance.fr/francemusique/l-orchestre-philharmonique-de-radio-france">L''Orchestre Philharmonique de Radio France</a>, June 2018. Commission: Radio France.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 57
+  date: '2017'
+  sort: '2017-06-01'
+  visible: true
+  types: [concert-music]
+  themes: []
+  description_html: '<em>Thrift and Shambled Nuance</em> — for orchestra (2.2.2.2 | 2.2.2.1 | 2perc | strings; 10 mins.). <a href="https://www.brusselsphilharmonic.be/">Brussels Philharmonic</a>. Commission: Brussels Philharmonic.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 58
+  date: '2023'
+  sort: '2023-01-01'
+  visible: true
+  types: [writing, research]
+  themes: []
+  description_html: '"World. Metaphors. Icons. Staging the Creative Process as Steps to Worlding." Doctoral thesis. University of Southampton, 2023.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 59
+  date: nov 2021
+  sort: '2021-11-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: '"Failure". <em>Documents</em>, Vol. 1, Issue 1. Projet Bloom, Paris, November 2021.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 60
+  date: dec 2016
+  sort: '2016-12-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: '"Meltdown Festival" — critical review. <em>TEMPO</em>, Vol. 70, Issue 273. Cambridge University Press, December 2016.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 61
+  date: jul 2015
+  sort: '2015-07-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: '"Spectrum of Sound" — critical review. <em>TEMPO</em>, Vol. 69, Issue 273. Cambridge University Press, July 2015.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 62
+  date: jun 2014
+  sort: '2014-06-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: '"The New Experimentalists". <em>TEMPO</em>, Vol. 68, Issue 269. Cambridge University Press, June 2014.'
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 63
+  date: feb 2025
+  sort: '2025-02-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: Spring campaign — sound design and composition. Bvlgari, February 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 64
+  date: jan 2025
+  sort: '2025-01-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: Oscar Reinhardt Collection video — sound design. <a href="https://courtauld.ac.uk/">Courtauld Gallery</a>, London, January 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 65
+  date: sept 2024
+  sort: '2024-09-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: Winter campaign — sound design and composition. Ferragamo, September 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 66
+  date: aug 2024
+  sort: '2024-08-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: The Magicians Table — immersive theatre show, sound design. London, August 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 67
+  date: jul 2024
+  sort: '2024-07-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: Summer campaign — sound design and composition. Ferragamo / Miu Miu, July 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 68
+  date: may 2024
+  sort: '2024-05-01'
+  visible: true
+  types: [moving-image]
+  themes: [film]
+  description_html: Frank Auerbach interview — sound design. <a href="https://courtauld.ac.uk/">Courtauld Gallery</a>, London, May 2024.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 69
+  date: oct 2026
+  sort: '2026-10-17'
+  visible: true
+  types: [performance, intermedia]
+  themes: [sensory-percussion, collaboration]
+  description_html: <em>Puss</em> — with Gary Zhexi Zhang and Klara Kofen. Somerset House Studios, London, October 17 2026. Part of 3 Evenings during Frieze week.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 70
+  date: jul 2026
+  sort: '2026-07-01'
+  visible: true
+  types: [moving-image]
+  themes: [film, collaboration]
+  description_html: Sound designer for research film. <a href="https://tba21.org/">TBA21 / Organismo</a>, July 2026.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 71
+  date: dec 2025
+  sort: '2025-12-12'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic, collaboration]
+  description_html: PHORNE live — Iklectik, London, December 12 2025. Duo with Klara Kofen.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 72
+  date: apr 2025
+  sort: '2025-04-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: Review of <em>Admiror, Or Revolutionary Sentiments</em>. By Sarah E. James. <em>Art Monthly</em>, Issue 485, April 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 73
+  date: mar 2025
+  sort: '2025-03-01'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: Review of <em>Rhadinace</em> at ICA London. <em>Art Monthly</em>, Issue 484, March 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 74
+  date: mar 2025
+  sort: '2025-03-02'
+  visible: true
+  types: [writing]
+  themes: []
+  description_html: Review of <em>Admiror, Or Revolutionary Sentiments</em>. By Gary Zhexi Zhang. <em>Art Review</em>, March 2025.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 75
+  date: oct 2023
+  sort: '2023-10-08'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: Live show with Dau. Servant Jazz Quarters, London, October 8 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 76
+  date: oct 2023
+  sort: '2023-10-06'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: Live show with Zyggurat. The White Hotel, Manchester, October 6 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 77
+  date: apr 2023
+  sort: '2023-04-01'
+  visible: true
+  types: [electronic-music]
+  themes: [electronic]
+  description_html: Live show. Iklectik, London, April 1 2023.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 78
+  date: jan 2020
+  sort: '2020-01-14'
+  visible: true
+  types: [performance]
+  themes: [sensory-percussion]
+  description_html: Poet Mechanic meets lovemusic — new work for lovemusic collective. Strasbourg, January 14 2020.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+- id: 79
+  date: '2026'
+  sort: '2026-01-01'
+  visible: true
+  types: [research]
+  themes: []
+  description_html: Hinrichsen Foundation Support Grant, 2026.
+  images: []
+  created: '2026-06-01T00:00:00'
+  modified: '2026-06-01T00:00:00'
+gallery: []
+gallery_shuffle: false
